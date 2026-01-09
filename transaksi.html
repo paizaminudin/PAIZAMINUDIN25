@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Transaksi -aplikasi paiz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .navbar {
+            background-color: #34495e;
+            display: flex;
+            justify-content: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+        }
+
+        .navbar a:hover {
+            background-color: #2c3e50;
+        }
+
+        .content {
+            background-color: white;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px;
+            width: 100%;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1a252f;
+        }
+
+        .link {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .link a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>aplikasi paiz</h1>
+        <p>Halaman Transaksi</p>
+    </div>
+
+    <div class="navbar">
+        <a href="PAIZAMINUDIN.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+
+    </div>
+
+    <div class="content">
+        <h2>Input Transaksi</h2>
+
+        <form>
+            <label>Nama Transaksi</label>
+            <input type="text" placeholder="Contoh: Beli Pulsa" required>
+
+            <label>Jumlah</label>
+            <input type="number" placeholder="Masukkan jumlah" required>
+
+            <label>Kategori</label>
+            <select>
+                <option>Pemasukan</option>
+                <option>Pengeluaran</option>
+            </select>
+
+            <button type="submit">Simpan</button>
+        </form>
+
+        <div class="link">
+            <a href="daftar transaksi.html">Lihat Daftar Transaksi</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
